@@ -1,1 +1,1 @@
-# Equalize-the-Array-algo
+# Equalize-the-Array-algo This code solves the Equalize Array problem by determining the minimum number of deletions needed so that all remaining elements are the same. The `equalizeArray` function counts the frequency of each number, finds the highest frequency, and subtracts it from the total number of elements to get the number of deletions required.
